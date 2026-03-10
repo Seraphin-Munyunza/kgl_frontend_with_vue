@@ -1,0 +1,8 @@
+:root {
+  --color-primary: #2E7D32;      /* Main Green */
+  --color-secondary: #2FAF9E;    /* Accent Green */
+  --color-button-hover: #1B5E20; /* Darker Green for hover */
+  --color-bg: #F3F9F4;           /* Page background */
+  --color-card: #FFFFFF;          /* Card background */
+  --color-text: #2C2C2C;         /* Text color */
+}
